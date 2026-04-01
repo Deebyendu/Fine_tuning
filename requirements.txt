@@ -1,0 +1,13 @@
+accelerate
+peft
+bitsandbytes
+transformers
+trl
+datasets
+huggingface
+torch
+huggingface_hub
+tokenizers
+dotenv
+hf_xet
+tensorboard

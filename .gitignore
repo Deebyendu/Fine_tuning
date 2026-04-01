@@ -1,0 +1,10 @@
+llama-2-7b-chat-finetuned
+llama-2-7b-chat-finetuned copy
+.venv/
+.env
+__pycache__/
+*.pyc
+results/
+main.py
+README.md
+uv.lock
